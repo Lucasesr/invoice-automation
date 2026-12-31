@@ -1,0 +1,12 @@
+Assunto: Nota fiscal 3321
+De: financeiro@example.com
+
+Olá, segue a cobrança do serviço de impressão.
+
+Fornecedor: Gráfica Santa Clara
+Número: 3321
+Data: 03/11/2026
+Pedido: PO-2005
+Valor total: R$ 2.100,00
+
+Obrigado.

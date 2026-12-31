@@ -1,0 +1,10 @@
+Assunto: Reenvio da nota 1021
+De: contato@example.com
+
+Oi, reenviando a nota porque o e-mail anterior talvez não tenha chegado.
+
+Fornecedor: Papelaria Horizonte
+Número: 1021
+Data: 03/11/2026
+Pedido: PO-2001
+Valor total: R$ 1.284,50

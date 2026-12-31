@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+  <supplier>Vale Azul Metais</supplier>
+  <number>455</number>
+  <date>2026-11-04</date>
+  <po>PO-2002</po>
+  <total>5430.00</total>
+</invoice>

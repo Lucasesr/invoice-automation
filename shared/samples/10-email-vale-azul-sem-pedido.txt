@@ -1,0 +1,7 @@
+Assunto: Nota 460
+De: financeiro@example.com
+
+Fornecedor: Vale Azul Metais
+Número: 460
+Data: 14/11/2026
+Valor total: 4.100,00

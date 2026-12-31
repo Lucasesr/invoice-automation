@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+  <supplier>Papelaria Horizonte</supplier>
+  <number>1021</number>
+  <date>2026-11-03</date>
+  <po>PO-2001</po>
+  <total>1284.50</total>
+</invoice>

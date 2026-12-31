@@ -1,0 +1,8 @@
+Assunto: Cobrança de licenças de software
+De: cobranca@example.com
+
+Fornecedor: Tecnologia Alvorada
+Número: 88
+Data: 07/11/2026
+Pedido: PO-2006
+Valor total: 780,00

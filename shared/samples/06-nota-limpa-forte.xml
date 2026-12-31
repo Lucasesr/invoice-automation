@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+  <supplier>Limpa Forte Serviços</supplier>
+  <number>780</number>
+  <date>2026-11-09</date>
+  <po>PO-2004</po>
+  <total>1240.00</total>
+</invoice>
